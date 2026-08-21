@@ -1,0 +1,9 @@
+Flask
+Flask-MySQLdb
+scikit-learn
+pandas
+numpy
+joblib
+matplotlib
+plotly
+gunicorn
